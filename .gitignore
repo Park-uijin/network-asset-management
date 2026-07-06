@@ -1,0 +1,24 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+verify/node_modules/
+verify/shots/
+frontend/dist/
+
+# Postgres (local demo only — not meant to be committed)
+pgsql/
+pgdata/
+pgpass.txt
+pg.log
+
+# Logs
+*.log
+
+# env
+.env
+backend/.env
