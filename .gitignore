@@ -9,6 +9,7 @@ frontend/node_modules/
 verify/node_modules/
 verify/shots/
 frontend/dist/
+frontend/*.tsbuildinfo
 
 # Postgres (local demo only — not meant to be committed)
 pgsql/
